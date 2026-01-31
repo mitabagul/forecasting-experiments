@@ -28,3 +28,8 @@ Strong forecasting starts with simple baselines to:
 ## Trade-offs & Assumptions
 - Prioritizes interpretability over model complexity
 - Uses small datasets for clarity and reproducibility
+
+## Future Work
+- Extend baseline methods with classical time-series models (e.g., ARIMA) after validating assumptions such as stationarity and seasonality.
+- Compare baseline performance against more advanced models to justify added complexity.
+
